@@ -38,3 +38,6 @@ M3.3A blocker closure reported successful; integrated milestone closed. Subseque
 
 ## M3.3B current state
 M3.3B implemented locally and reported verified within scope. Canonical desktop localization catalog coverage is complete (2,229/2,229), not linguistic certification or proof of exhaustive runtime coverage. About page now prioritizes GrapeDeck, with Filee/YummyOrange credits and offline notices; inherited sponsorship button removed. Centralized DeckIdentity.PatreonUrl / PayPalUrl and ValidHttpsUrl reported implemented, hidden when unconfigured. Native linguistic review and inherited mixed-script filename display remain tracked. Final owner M3 acceptance pending. A static upstream capability inventory has been proposed before M4, not authorized.
+
+## Current owner decision — 2026-12-16
+M3 formally accepted and closed, 8/8 owner approvals, no additional feedback. Carry forward minor licence introduction wording, mixed-script filename presentation, native linguistic review, Faruma and public redistribution clearance, and M10 sponsorship configuration. M3.4 feature parity inventory proposed before M4; no new implementation authorization. This supersedes earlier pending M3 acceptance statements.
