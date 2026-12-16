@@ -8,8 +8,8 @@ Snapshot: 2026-12-16. Status based on supplied local agent reports; not an indep
 | M1 | Approved | Product identity and eight design areas |
 | M2 | Approved / complete | Design package and implementation mapping |
 | M3.1 | Implemented locally | Identity, shared tokens, localization, navigation contracts |
-| M3.2 | Implemented locally; review pending | Neon shell, grouped navigation and working tool discovery |
-| M3.3 | Pending | Integrated verification and bounded localization completion |
+| M3.2 | Accepted / complete | Neon shell, grouped navigation and working tool discovery |
+| M3.3 | Accepted / closed | Integrated verification and bounded localization completion |
 | M4 | Planned | Natural Bunch and Vine |
 | M5 | Planned | Compression and utilities |
 | M6 | Planned | Markdown Studio |
@@ -43,3 +43,6 @@ Codex reports final Release build passed (0 errors, 18 warnings), targeted sideb
 
 ## M3.3B completion (2026-12-16)
 Neon reports all seven localization batches complete: 2,229 canonical English and 2,229 Dhivehi entries, zero missing keys, duplicates or placeholder mismatches, 71 intentional non-Thaana identifiers, 24 inherited catalogs retained. Product-first About page completed; inherited dedicated sponsorship button removed, optional Patreon/PayPal controls hidden until configured; offline notices preserved. Corrective Release build passed (0 errors, 18 inherited warnings, 29.22s), focused tests 11/11 (17.09s), native isolated Dhivehi launch/shutdown exit 0. Prior About scroll test resolved. Six supplied screenshots reviewed; shell and About direction satisfactory. Native linguistic review, mixed-script filename isolation in inherited editors, full runtime localization coverage and release clearance remain outstanding. M3.3C owner acceptance pending. Proposed M3.4 static feature-parity inventory is not yet authorized; M4 remains unauthorized.
+
+## Final M3 acceptance — 2026-12-16
+Owner approved all eight M3.3C acceptance criteria without additional feedback: shell/identity, Frost/Charcoal, grouped 26-page navigation, About/credits, localization subject to linguistic review, sponsorship-ready integration, integrated verification/corrections, and carry-forward refinements. M3 is formally closed. M3.4 static feature parity and capability inventory is proposed, not authorized; M4 remains unauthorized. Release gates and documented limitations remain open.
