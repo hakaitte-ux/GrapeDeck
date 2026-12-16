@@ -10,7 +10,9 @@ Snapshot: 2026-12-16. Status based on supplied local agent reports; not an indep
 | M3.1 | Implemented locally | Identity, shared tokens, localization, navigation contracts |
 | M3.2 | Accepted / complete | Neon shell, grouped navigation and working tool discovery |
 | M3.3 | Accepted / closed | Integrated verification and bounded localization completion |
-| M4 | Planned | Natural Bunch and Vine |
+| M3.4 | Complete (reported) | Static capability inventory and upstream applicability review |
+| M3.5 | Recommended; not authorized | Narrow safety and stability corrections |
+| M4 | Design approved; implementation pending | Natural Bunch and Vine |
 | M5 | Planned | Compression and utilities |
 | M6 | Planned | Markdown Studio |
 | M7 | Planned | Image and media editors |
@@ -56,3 +58,7 @@ M4-D1 Vine design exploration and owner acceptance complete (12/12, no feedback)
 
 ## Latest approved direction
 M4-D2 consolidated technical review complete and owner-approved (8/8). Native feasibility conditional; six bounded native experiments remain pending authorization. M3.4 remains the active authorized static inventory; resume using Neon handoff and incremental deliverables. M3.5 conditional on confirmed findings. Pause further assignments until Codex is available.
+
+
+## M3.4 completion — 2026-12-16
+Codex reports completion of all four static inventory stages: 325 canonical identifiers including folders, 324 file formats, 511 registered extensions (187 secondary aliases), 195 writable and 129 read-only formats, 45 converters, 7,626 operation records and 7,020 unique input/output pairs. Record breakdown: 3,221 built-in, 43 native/platform-dependent and 4,362 external-engine-dependent. CSV totals matched and no route endpoints remained unresolved. These are static registration counts, not runtime availability guarantees. The fixed Filee-Latest README at the comparison snapshot `425f8001` substituted for the unavailable owner-supplied README. Targeted dependency security and data-integrity stabilization is recommended before M4; detailed unremediated findings remain in local engineering documentation. No accidental M3 functionality loss confirmed within reviewed scope. No builds, runtime tests or production source changes reported during M3.4. Native Vine validation and redistribution clearance remain open. M3.5 and M4 implementation require separate owner authorization. This supersedes earlier M3.4 pending statements.
