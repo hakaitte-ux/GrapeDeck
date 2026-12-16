@@ -15,3 +15,6 @@ The public repository currently holds only cleared original documentation and br
 
 ## Current handoff
 M3.1 and M3.2 reported implemented locally. Owner visual review and M3.3 authorization are pending; preserve existing DeckIdentity, DeckTokens, DeckFonts and DeckNavigation contracts. Preserve all inherited settings, legacy resource aliases, custom themes, 8 DIP default and Faruma restrictions. New shell Dhivehi strings are reported complete; 2,038 inherited fallbacks remain. Use bounded localization batches and native linguistic review; do not claim full coverage prematurely. No Natural Bunch or Vine implementation before M4. Stop after report and owner review.
+
+## Latest handoff (2026-12-16)
+M3.3A verification performed; one remaining group-header selection exception correction is unverified in the latest working tree. Do not treat prior passing builds as verification of later edits. Recommended bounded follow-up: build final tree and check affected sidebar selection/collapse/RTL behavior and the final About/History edits. Do not reopen M0 or repeat unrelated workflows. Neon localization handoff is prepared, but separate authorization is required. Seven translation batches, 2,038 missing Dhivehi keys; linguistic review remains necessary. No source publication or M4 work authorized.
