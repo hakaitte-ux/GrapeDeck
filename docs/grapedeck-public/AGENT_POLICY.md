@@ -1,0 +1,17 @@
+# Agent execution and continuity policy
+
+Owner and ChatGPT coordinate product decisions. Codex owns technical foundation, security and focused verification; Neon owns visual implementation and UI/UX mapping. Neither may independently redesign approved concepts or start subsequent work. Source modifications are sequential unless explicit non-overlapping ownership is established.
+
+## Assignment discipline
+Every assignment specifies objective, authorized and excluded scope, source ownership, deliverables, acceptance criteria and stopping conditions. Read current local instructions and handoff before editing. Preserve user changes, existing working features and upstream notices. No subagents, dependency installations, broad refactors or additional milestones without authorization.
+
+Default verification: one initial build and one justified corrective retry; focused affected tests, one targeted diagnostic rerun, five-minute command timeout with one justified extension, approximately 20 minutes cumulative automated verification for M3. Do not weaken tests, run full inherited matrices or chase optional engine skips. Stop stalled assignment-owned processes safely. Critical security, licensing and data-integrity issues stop affected work; classify inherited and environmental limitations and defer unrelated improvements. Report incomplete verification honestly.
+
+## Handoff
+Report modified paths, completed functionality, test outcomes, actual screenshots where applicable, limitations, blockers, exact interfaces for next owner and readiness. Preserve earlier evidence. Update local decision register, context, architecture, roadmap and handoff only as needed. Public snapshots must distinguish approved, implemented, verified and planned status. No private paths, personal data, logs or restricted assets.
+
+## Repository boundary
+The public repository currently holds only cleared original documentation and branding. Do not push inherited source/history, binaries or fonts until separate clearance and authorization. Public documentation updates do not authorize local source commits or pushes. The public documentation branch history may be independent from the local Filee-derived history: coordinate a non-destructive integration plan before any source synchronization. Do not force-push, blindly merge unrelated histories or overwrite either set of documentation.
+
+## Current handoff
+M3.1 reported complete locally. M3.2 shell is next; consume existing DeckIdentity, DeckTokens, DeckFonts and DeckNavigation contracts. Preserve all inherited settings, legacy resource aliases, custom themes, 8 DIP default and Faruma restrictions. Complete the new shell's Dhivehi strings; track inherited translation gaps. No Natural Bunch or Vine implementation before M4. Stop after report and owner review.
