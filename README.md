@@ -46,7 +46,7 @@ A dedicated desktop workspace for file conversion, editing studios, batch proces
 
 ### The Vine
 
-A planned floating desktop shelf for collecting files from different folders, organizing them into groups and dragging freshly processed outputs into other applications. Clear a collection without deleting its original files.
+A planned adaptive desktop-edge or floating shelf for collecting files from different folders, organizing them into groups and dragging freshly processed outputs into other applications. Clear a collection without deleting its original files.
 
 ### Markdown Studio
 
@@ -70,7 +70,7 @@ A planned visual workflow builder for combining file operations into reusable se
 - **Automation:** watch folders, configurable output destinations and reusable processing settings.
 - **Connectivity:** inherited local-network file and note sharing infrastructure.
 
-These capabilities build on Filee's existing services. Individual GrapeDeck routes and optional engine requirements are being verified.
+These capabilities build on Filee's existing services. A static capability inventory is complete; runtime coverage and optional engine availability remain subject to verification.
 
 ### Planned enhancements
 
@@ -94,7 +94,11 @@ These capabilities build on Filee's existing services. Individual GrapeDeck rout
 
 ## Formats
 
-Representative format families inherited from the conversion foundation:
+The M3.4 static capability inventory identifies **324 registered file formats**, **511 registered extensions**, **45 registered converters** and **7,020 unique input/output pairs** in the current development foundation.
+
+Of these formats, 195 are writable and 129 are read-only. There are 7,626 registered conversion and operation records, including 3,221 built-in, 43 native or platform-dependent and 4,362 external-engine-dependent records. These are registration counts, not a certification of successful runtime conversion. Folder support is counted separately.
+
+Representative format families:
 
 | Category | Examples |
 |---|---|
@@ -120,7 +124,7 @@ GrapeDeck is not available for public installation yet. Windows is the initial t
 
 GrapeDeck uses C#, .NET 10 and Avalonia, extending Filee's modular conversion, routing, editor and job-processing architecture.
 
-The local application foundation and redesigned desktop shell are implemented. Integrated verification is the current development stage; the Natural Bunch, The Vine and expanded studios follow in later milestones.
+The local application foundation and redesigned desktop shell are implemented and accepted. Static capability consolidation is complete (M3.4). Targeted stabilization is recommended before production development of the Natural Bunch and The Vine, whose designs are approved. The Vine architecture remains subject to native validation.
 
 This repository currently contains project documentation and original branding. Application source and build instructions will be published once redistribution requirements are resolved.
 
@@ -129,6 +133,7 @@ This repository currently contains project documentation and original branding. 
 | [Project context](docs/grapedeck-public/PROJECT_CONTEXT.md) | Product direction and architecture |
 | [Design baseline](docs/grapedeck-public/DESIGN_BASELINE.md) | Approved visual and functional requirements |
 | [Natural Bunch specification](docs/grapedeck-public/BUNCH_SPECIFICATION.md) | Contextual interaction design |
+| [Adaptive Vine specification](docs/grapedeck-public/VINE_SPECIFICATION.md) | Approved shelf design and conditional technical architecture |
 | [Roadmap](docs/grapedeck-public/ROADMAP.md) | Milestones and development progress |
 | [Agent policy](docs/grapedeck-public/AGENT_POLICY.md) | Development coordination and verification rules |
 
