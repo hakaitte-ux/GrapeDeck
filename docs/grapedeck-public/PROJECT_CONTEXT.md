@@ -59,3 +59,7 @@ Codex reports completion of all four static inventory stages: 325 canonical iden
 
 ## M3.5 authorization — 2026-12-16
 Owner authorized bounded stabilization after M3.4. Scope: confirmed Watch Folder data-integrity and filter correctness issues, targeted optional-engine security maintenance, and compatible image-memory safeguards. Incremental checkpoints, focused verification, no unrelated features or upstream merge. Detailed unremediated findings remain in local engineering records. M4 production implementation and native Vine experiments remain separately gated. This supersedes earlier pending M3.5 authorization statements.
+
+
+## M3.5 technical completion — 2026-12-16
+Codex reports targeted stabilization and final engine-security closure complete. Initial Release build passed with 12 warnings and zero errors; 20 focused tests passed. Independent Neon package investigation resolved a download-payload discrepancy. Final closure Release build passed with 11 inherited warnings and zero errors (13.65 seconds); 18 focused tests passed with no failures or skips. Optional-engine version eligibility and checksum checks are reported enforced. Remaining limitations include installed-engine runtime and signature verification, historical package checksum provenance, source-version detection edge cases, memory estimation and native non-Windows verification. Technical completion is reported, not independently reproduced. Owner acceptance and separate M4.1 authorization remain pending. Native Vine experiments and redistribution clearance remain open.
