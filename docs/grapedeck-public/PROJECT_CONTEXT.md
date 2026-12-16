@@ -14,7 +14,7 @@ Build a professional Windows-first, local-first file toolkit. Preserve Filee's c
 - Public documentation lives in docs/grapedeck-public; detailed local records remain under docs/grapedeck and the workspace Design directory.
 
 ## Current state
-M0–M2 complete. M3.1 implemented locally by Codex. M3.2 is reported implemented locally by Neon; owner visual review and M3.3 authorization are pending. The shell includes grouped navigation, Ctrl+K search, real Home history and pinned tools, and display-only v0.1.0-dev. M3.1 report identifies DeckIdentity.cs, DeckTokens.cs, DeckFonts.cs, DeckNavigation.cs, LocalizationService.cs and ThemeService.cs. Preserve these contracts; inspect actual interfaces before modifying them.
+M0–M3 complete and owner-accepted. M3.4 static inventory completed by Codex, with targeted M3.5 stabilization recommended and not yet authorized. M4 design approved; production implementation pending. The shell includes grouped navigation, Ctrl+K search, real Home history and pinned tools, and display-only v0.1.0-dev. M3.1 report identifies DeckIdentity.cs, DeckTokens.cs, DeckFonts.cs, DeckNavigation.cs, LocalizationService.cs and ThemeService.cs. Preserve these contracts; inspect actual interfaces before modifying them.
 
 Inherited editor windows are exposed first, integrated into shared studios later. All 26 destinations are mapped, not all are implemented. Do not label planned functionality as available.
 
@@ -51,3 +51,7 @@ The owner approved all twelve Adaptive Vine design decisions on 2026-12-16. [VIN
 
 ## Latest approved direction
 Adaptive Vine technical architecture approved after consolidated M4-D2 review. See VINE_SPECIFICATION.md. No native proof of concept or production implementation performed. Codex M3.4 remains outstanding; other agents idle pending consolidation.
+
+
+## M3.4 completion — 2026-12-16
+Codex reports completion of all four static inventory stages: 325 canonical identifiers including folders, 324 file formats, 511 registered extensions (187 secondary aliases), 195 writable and 129 read-only formats, 45 converters, 7,626 operation records and 7,020 unique input/output pairs. Record breakdown: 3,221 built-in, 43 native/platform-dependent and 4,362 external-engine-dependent. CSV totals matched and no route endpoints remained unresolved. These are static registration counts, not runtime availability guarantees. The fixed Filee-Latest README at the comparison snapshot `425f8001` substituted for the unavailable owner-supplied README. Targeted dependency security and data-integrity stabilization is recommended before M4; detailed unremediated findings remain in local engineering documentation. No accidental M3 functionality loss confirmed within reviewed scope. No builds, runtime tests or production source changes reported during M3.4. Native Vine validation and redistribution clearance remain open. M3.5 and M4 implementation require separate owner authorization. This supersedes earlier M3.4 pending statements.
