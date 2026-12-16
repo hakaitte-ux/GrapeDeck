@@ -8,7 +8,7 @@ Snapshot: 2026-12-16. Status based on supplied local agent reports; not an indep
 | M1 | Approved | Product identity and eight design areas |
 | M2 | Approved / complete | Design package and implementation mapping |
 | M3.1 | Implemented locally | Identity, shared tokens, localization, navigation contracts |
-| M3.2 | Next | Neon shell, grouped navigation and working tool discovery |
+| M3.2 | Implemented locally; review pending | Neon shell, grouped navigation and working tool discovery |
 | M3.3 | Pending | Integrated verification and bounded localization completion |
 | M4 | Planned | Natural Bunch and Vine |
 | M5 | Planned | Compression and utilities |
@@ -23,8 +23,11 @@ M0: Release build 31 warnings, no errors; engines 4,751 passed, 8 failed, 786 sk
 M3.1: initial and corrective Release builds passed (19 and 18 warnings), 15 focused tests passed, native Windows launch/shutdown, mixed-script Faruma rendering, image editor and Markdown conversion reported passed. No known critical introduced regression reported. Not a full regression certification.
 M3.1 translation: 109 catalog entries, 2,042 fallback entries. Full localization not complete.
 
+## M3.2 evidence
+Neon reports a corrective Release build passed (0 errors, 18 warnings, 24.38s), 7/7 focused tests passed (14.14s), live ImageEditWindow launch and clean isolated desktop shutdown. All 26 routes accounted for; inherited settings retained. Dhivehi catalog: 176 entries, 2,038 fallbacks. Six rendered screenshots reported but not independently reviewed. Test selection differs from M3.1 and should be recorded during integrated verification.
+
 ## Next acceptance gate
-M3.2 must preserve real working settings and editors, account for 26 destinations, implement approved shell and themes, localize new/redesigned surfaces, document actual runtime screenshots and focused checks. Codex stays idle during Neon source edits. M3.3 follows separately authorized review.
+Owner visual review of actual M3.2 screenshots, then separately authorized M3.3 focused integrated verification and bounded localization work. No M4 implementation yet.
 
 ## Open gates
 Faruma licensing; public source/history and engine/asset clearance; native overlay interaction verification in M4; advanced PDF and Dhivehi OCR feasibility; comprehensive release testing. No release dates promised.
