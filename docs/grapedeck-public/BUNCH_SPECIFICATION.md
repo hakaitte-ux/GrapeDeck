@@ -1,0 +1,25 @@
+# Natural Bunch — approved interaction specification
+
+Approved by project owner on 2026-12-16. Supersedes any donut-like final visual proposal. M4 implementation is not yet authorized.
+
+## Geometry and identity
+Independent circular action targets in an organic 3–2–1 cluster, with slight vertical offsets, visible gaps and no outer ring, wedges or central hub. Transparent native overlay. Noninteractive stem and sage-green cancellation leaf. Frost and Charcoal variants. Default diameter 74 DIP, horizontal spacing approximately 10 DIP, nearest vertical gaps approximately 4–10 DIP, cluster width approximately 242 DIP, leaf approximately 80 × 46 DIP. Dimensions are starting points subject to native DPI, readability and hit-testing validation. Hover changes appearance, not hit area. Ordinary UI radius remains 8 DIP.
+
+## Interaction
+Reuse inherited global drag detection, nonactivating overlay and processing infrastructure where compatible. Convert, Tools and Actions modes; configurable activation and mode gestures. Hover shows icon/short label and descriptive tooltip. Drop runs a compatible preset or opens the appropriate existing editor. Leaf or Escape cancels without creating a job or modifying originals. Stem and gaps must not submit work. Stable positioning during drag; reposition whole cluster within monitor work area, including mixed DPI and screen edges. Keyboard access and focus feedback required.
+
+## Profiles and overflow
+1–3 actions: compact organic mini-cluster; 4–6: adapted natural cluster; 7+: five action grapes and More. Additional pages, mouse wheel and Tab navigation, Back where appropriate, nested action groups as secondary clusters. Reuse positions across pages. Provide a way to reach every page and return, including profiles with more than two pages. Preserve presets, ordering, format matching, groups and mixed-file compatibility. Non-destructive migration of Front/Back lists into modes/pages; ambiguous assignments retained in an identified migration group. No silent action loss. Only expose actions that actually exist and are compatible; future capabilities in concept sketches are illustrative.
+
+## Styling and customization
+Readable purple/lavender targets, sage leaf, accessible foregrounds and hover outlines. Short fade/scale and mode/page label transitions, approximately 120–180 ms; targets available promptly and stable during drag; honor reduced motion. Existing progress/results infrastructure takes over after submission. Proposed customization ranges: grape diameter 60–86 DIP, spacing 4–16 DIP, opacity 65–100%, icon/text/both labels and custom accent. Validate contrast and safe sizing; cancellation remains recognizable and accessible. No opaque rectangular backdrop.
+
+## Configuration editor
+Adapt inherited three-column profile editor: searchable profiles and extension matching; live Natural Bunch preview with Convert/Tools/Actions tabs, page controls and drag-to-arrange; searchable available actions/presets/groups and filters. Preserve New preset, New group, Copy to folder, existing ordering and all inherited management capabilities. Profiles & layout, Behaviour, Appearance, Import/export sections. Provide reset/save, backup and restoration. Replace visible donut-size editor with grape size/spacing controls. Final preview and runtime overlay share geometry and hit-target logic where practical.
+
+## Localization
+Faruma for Thaana through authorized local resolution; correct RTL labels and flow-aware tooltips, readable line heights, unchanged Latin format identifiers. Keep overall cluster and cancellation leaf in consistent physical positions across languages. Human linguistic review required. No restricted font redistribution.
+
+## Implementation and acceptance
+M4.1 Codex: geometry/hit testing, modes, non-destructive migration and safe cancellation; M4.2 Neon: rendering, animation, themes and profile editor; M4.3 focused native Windows and visual verification. Vine receives separate bounded scope. M3.3 integrated verification/localization precedes M4. No source changes authorized by this document.
+Acceptance: actual native overlay and editor preview visibly resemble grape bunches, no donut ring/wedges/hub; all inherited actions preserved and reachable; correct cancellation and drop routing; no duplicate jobs; verified keyboard, mixed DPI, screen edges, modes, pagination, grouped actions, both themes and Dhivehi labels. Capture real runtime evidence. Do not claim unverified behavior as complete.
