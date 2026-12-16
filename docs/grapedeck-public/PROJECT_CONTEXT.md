@@ -44,3 +44,6 @@ M3 formally accepted and closed, 8/8 owner approvals, no additional feedback. Ca
 
 ## Upstream research snapshot
 Neon reports separate latest reference at `425f800169957356cf1e62a09c546984e4f20dd5`, owner fork `https://github.com/hakaitte-ux/Filee`, original baseline unchanged. Research identifies target-size compression, native Windows OCR, PDF signing/flattening/editable PPTX, RAW development, privacy redaction, expanded formats/routing and safety fixes as candidates. Static research only; current GrapeDeck presence, applicability, licensing and runtime behavior remain subject to confirmation. Codex owns consolidation; no new implementation authorized.
+
+## Approved Vine design — 2026-12-16
+The owner approved all twelve Adaptive Vine design decisions on 2026-12-16. [VINE_SPECIFICATION.md](VINE_SPECIFICATION.md) is the controlling approved design reference. Native feasibility remains unverified; no production implementation authorized.
