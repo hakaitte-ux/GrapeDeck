@@ -26,3 +26,6 @@ Public source/history and binaries remain blocked pending asset, engine, licence
 
 ## Reference hierarchy
 Owner's latest explicit decision > approved design specification and assets > latest implementation handoff > earlier plans. If a material conflict arises, record it and obtain approval. This public snapshot cannot certify unseen local source.
+
+## Latest approved refinement
+2026-12-16: owner approved the Natural Bunch revision (8/8). [BUNCH_SPECIFICATION.md](BUNCH_SPECIFICATION.md) controls final M4 visual and interaction behavior. Current inherited donut is transitional only. M3.3 verification and localization remain ahead of M4; no new implementation authorization.
