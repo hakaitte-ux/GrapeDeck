@@ -1,0 +1,28 @@
+# Project context
+
+Updated: 2026-12-16. Public continuity snapshot, consolidated from owner-approved designs and supplied agent reports. It does not replace the detailed local implementation records.
+
+## Mission
+Build a professional Windows-first, local-first file toolkit. Preserve Filee's capabilities and Git history subject to clearance; adapt relevant YummyOrange ideas into C# rather than merging incompatible codebases. Prefer extending working components to rewriting them. Core use should not require accounts or paid AI.
+
+## Foundation
+- Filee reference and local foundation pinned at 0823374c during M0.
+- YummyOrange reference pinned at 32edd33 during M0.
+- C#, .NET 10, Avalonia/MVVM; existing routing, processing engines, presets, jobs, editors and configuration.
+- Reference repositories remain read-only.
+- Local workspace separates the development repository, reference clones and design materials.
+- Public documentation lives in docs/grapedeck-public; detailed local records remain under docs/grapedeck and the workspace Design directory.
+
+## Current state
+M0–M2 complete. M3.1 implemented locally by Codex. M3.2 is the next assignment, subject to owner authorization. M3.1 report identifies DeckIdentity.cs, DeckTokens.cs, DeckFonts.cs, DeckNavigation.cs, LocalizationService.cs and ThemeService.cs. Preserve these contracts; inspect actual interfaces before modifying them.
+
+Inherited editor windows are exposed first, integrated into shared studios later. All 26 destinations are mapped, not all are implemented. Do not label planned functionality as available.
+
+## Localization
+Full English and Dhivehi UI, Faruma, RTL and mixed-script editing are requirements. M3.1 reported 109 catalog entries (six unchanged brand names) and 2,042 English fallbacks. Finish redesigned surfaces in M3.2, remaining inherited strings in a separately bounded localization pass. Preserve inherited languages. Verify text shaping, fili, direction isolation, caret/selection and document fidelity. OCR remains feasibility pending.
+
+## Release gates
+Public source/history and binaries remain blocked pending asset, engine, licence, sensitive-history, signing and update infrastructure clearance. Faruma redistribution is not established; use authorized local resolution only. Public documentation is not authorization to publish source. No local machine paths, logs, SDKs, personal files or restricted fonts belong here.
+
+## Reference hierarchy
+Owner's latest explicit decision > approved design specification and assets > latest implementation handoff > earlier plans. If a material conflict arises, record it and obtain approval. This public snapshot cannot certify unseen local source.
