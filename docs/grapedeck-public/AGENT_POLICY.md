@@ -30,3 +30,7 @@ M3.3C owner acceptance complete (8/8). Both agents idle. Next proposed assignmen
 
 ## M3.4-N research handoff and model allocation
 Neon completed isolated upstream research; Codex retains M3.4 inventory ownership and should consume the handoff rather than repeat upstream research. Future agent assignments must specify platform, recommended model and reasoning setting (where selectable), context continuity and usage-aware rationale. Prefer economical capable models for routine/static work, escalate for genuine complexity, consider Claude alongside Gemini and Codex, preserve nonoverlapping ownership. No new implementation without owner approval.
+
+
+## Latest approved direction
+Usage-conscious execution refinement: prefer short targeted prompts, reuse saved handoffs, produce useful artifacts early and checkpoint each bounded work stage. Avoid redundant context gathering and multiple reports unless justified. Expensive reasoning reserved for specific difficult questions. M3.4 resume retains full inventory scope but consolidates deliverables into a report and two CSV inventories; preserve existing partial artifacts and never restart completed work. No further agent assignments until Codex available.
