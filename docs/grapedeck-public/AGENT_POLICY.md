@@ -18,3 +18,6 @@ M3.1 and M3.2 reported implemented locally. Owner visual review and M3.3 authori
 
 ## Latest handoff (2026-12-16)
 M3.3A verification performed; one remaining group-header selection exception correction is unverified in the latest working tree. Do not treat prior passing builds as verification of later edits. Recommended bounded follow-up: build final tree and check affected sidebar selection/collapse/RTL behavior and the final About/History edits. Do not reopen M0 or repeat unrelated workflows. Neon localization handoff is prepared, but separate authorization is required. Seven translation batches, 2,038 missing Dhivehi keys; linguistic review remains necessary. No source publication or M4 work authorized.
+
+## Latest coordination update
+M3.3A closed after successful targeted verification. Codex subsequently made About page changes; an About test remains unresolved and its work was interrupted by usage limits. Proposed next assignment is Neon M3.3B, preserving the unfinished About changes and verifying them within scope; requires owner authorization. Codex must remain idle during Neon source edits. Do not assume new About changes have passed all checks. Preserve offline notices and official product identity. Sponsorship links must be owner-provided and verified before activation. No source synchronization or publication.
