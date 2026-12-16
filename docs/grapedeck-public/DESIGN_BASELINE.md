@@ -36,3 +36,6 @@ Full application-wide English and Dhivehi, Faruma preferred locally, mirrored na
 
 ## Not approved for immediate implementation
 Advanced PDF editing, OCR, new engines, target-size algorithms, Vine, Natural Bunch and full Markdown Studio are later milestones. Media link downloading needs scoped evaluation. No release or public source publication until clearance.
+
+## Approved Natural Bunch refinement (2026-12-16)
+All eight refinements approved by owner. The final overlay and configuration preview must use independent circular grapes in a natural 3–2–1 cluster: no donut ring, wedges or central hub. The inherited donut remains transitional until M4. See [BUNCH_SPECIFICATION.md](BUNCH_SPECIFICATION.md) for the controlling geometry, interaction, migration, customization and acceptance criteria.
