@@ -42,3 +42,6 @@ All eight refinements approved by owner. The final overlay and configuration pre
 
 ## About page and sponsorship
 Owner requested a product-first About page: GrapeDeck identity, tagline, display version, description and official project links first; dedicated Filee technical-foundation and YummyOrange inspiration credits second; preserve full applicable notices and offline licence access. Avoid implying upstream authors own or endorse GrapeDeck. Owner also requested official Patreon and PayPal sponsorship before final release. Prepare voluntary support UI, hide until valid owner-provided URLs are available, and add README badges and GitHub funding configuration before release. No embedded payments or intrusive prompts. Removal of inherited dedicated donation controls is proposed for owner approval; retain proper upstream acknowledgement.
+
+## Approved Vine design — 2026-12-16
+The Adaptive Vine design is owner-approved (12/12). See [VINE_SPECIFICATION.md](VINE_SPECIFICATION.md) for controlling layout, lifecycle, safety, localization and interaction requirements. Prototype exports are design evidence only.
