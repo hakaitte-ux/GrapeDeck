@@ -14,12 +14,12 @@ Build a professional Windows-first, local-first file toolkit. Preserve Filee's c
 - Public documentation lives in docs/grapedeck-public; detailed local records remain under docs/grapedeck and the workspace Design directory.
 
 ## Current state
-M0–M2 complete. M3.1 implemented locally by Codex. M3.2 is the next assignment, subject to owner authorization. M3.1 report identifies DeckIdentity.cs, DeckTokens.cs, DeckFonts.cs, DeckNavigation.cs, LocalizationService.cs and ThemeService.cs. Preserve these contracts; inspect actual interfaces before modifying them.
+M0–M2 complete. M3.1 implemented locally by Codex. M3.2 is reported implemented locally by Neon; owner visual review and M3.3 authorization are pending. The shell includes grouped navigation, Ctrl+K search, real Home history and pinned tools, and display-only v0.1.0-dev. M3.1 report identifies DeckIdentity.cs, DeckTokens.cs, DeckFonts.cs, DeckNavigation.cs, LocalizationService.cs and ThemeService.cs. Preserve these contracts; inspect actual interfaces before modifying them.
 
 Inherited editor windows are exposed first, integrated into shared studios later. All 26 destinations are mapped, not all are implemented. Do not label planned functionality as available.
 
 ## Localization
-Full English and Dhivehi UI, Faruma, RTL and mixed-script editing are requirements. M3.1 reported 109 catalog entries (six unchanged brand names) and 2,042 English fallbacks. Finish redesigned surfaces in M3.2, remaining inherited strings in a separately bounded localization pass. Preserve inherited languages. Verify text shaping, fili, direction isolation, caret/selection and document fidelity. OCR remains feasibility pending.
+Full English and Dhivehi UI, Faruma, RTL and mixed-script editing are requirements. M3.1 reported 109 catalog entries (six unchanged brand names) and 2,042 English fallbacks. M3.2 reports 176 Dhivehi entries and 2,038 inherited English fallbacks; new shell/destination strings are reported complete. Remaining inherited strings require a separately bounded localization pass. Preserve inherited languages. Verify text shaping, fili, direction isolation, caret/selection and document fidelity. OCR remains feasibility pending.
 
 ## Release gates
 Public source/history and binaries remain blocked pending asset, engine, licence, sensitive-history, signing and update infrastructure clearance. Faruma redistribution is not established; use authorized local resolution only. Public documentation is not authorization to publish source. No local machine paths, logs, SDKs, personal files or restricted fonts belong here.
