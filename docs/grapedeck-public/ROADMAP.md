@@ -31,3 +31,6 @@ Owner visual review of actual M3.2 screenshots, then separately authorized M3.3 
 
 ## Open gates
 Faruma licensing; public source/history and engine/asset clearance; native overlay interaction verification in M4; advanced PDF and Dhivehi OCR feasibility; comprehensive release testing. No release dates promised.
+
+## Natural Bunch design review
+2026-12-16: owner approved all eight refinements after reviewing M3.2 screenshots. Final grape geometry and configuration preview are mandatory for M4; see [BUNCH_SPECIFICATION.md](BUNCH_SPECIFICATION.md). M3.2 screenshots reviewed by ChatGPT; broad shell direction satisfactory, owner final M3 acceptance and M3.3 authorization still pending. Remaining Dhivehi localization is not complete. No M4 authorization.
