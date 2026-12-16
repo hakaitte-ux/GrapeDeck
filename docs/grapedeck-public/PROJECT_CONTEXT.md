@@ -41,3 +41,6 @@ M3.3B implemented locally and reported verified within scope. Canonical desktop 
 
 ## Current owner decision — 2026-12-16
 M3 formally accepted and closed, 8/8 owner approvals, no additional feedback. Carry forward minor licence introduction wording, mixed-script filename presentation, native linguistic review, Faruma and public redistribution clearance, and M10 sponsorship configuration. M3.4 feature parity inventory proposed before M4; no new implementation authorization. This supersedes earlier pending M3 acceptance statements.
+
+## Upstream research snapshot
+Neon reports separate latest reference at `425f800169957356cf1e62a09c546984e4f20dd5`, owner fork `https://github.com/hakaitte-ux/Filee`, original baseline unchanged. Research identifies target-size compression, native Windows OCR, PDF signing/flattening/editable PPTX, RAW development, privacy redaction, expanded formats/routing and safety fixes as candidates. Static research only; current GrapeDeck presence, applicability, licensing and runtime behavior remain subject to confirmation. Codex owns consolidation; no new implementation authorized.
