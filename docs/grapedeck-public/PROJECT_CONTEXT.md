@@ -29,3 +29,6 @@ Owner's latest explicit decision > approved design specification and assets > la
 
 ## Latest approved refinement
 2026-12-16: owner approved the Natural Bunch revision (8/8). [BUNCH_SPECIFICATION.md](BUNCH_SPECIFICATION.md) controls final M4 visual and interaction behavior. Current inherited donut is transitional only. M3.3 verification and localization remain ahead of M4; no new implementation authorization.
+
+## M3.3A handoff (2026-12-16)
+Owner authorized M3.3A; Codex reports integrated verification performed, with representative workflows passed and one outstanding sidebar regression correction awaiting build/runtime verification. Final working tree has not been verified after the last edits. Localization handoff ready: 2,214 English keys, 176 Dhivehi entries, 2,038 fallbacks, no reported duplicate keys or placeholder mismatches. Faruma mixed-script input/selection and RTL placement reported verified. Recommended next step is a narrowly bounded correction verification before authorizing Neon localization. Earlier pending-authorization statements are historical. No M4 authorization.
