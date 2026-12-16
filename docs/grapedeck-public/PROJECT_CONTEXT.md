@@ -35,3 +35,6 @@ Owner authorized M3.3A; Codex reports integrated verification performed, with re
 
 ## Latest implementation status
 M3.3A blocker closure reported successful; integrated milestone closed. Subsequent product-first About copy and project links were implemented by Codex, with separate About test verification interrupted by usage limit. Latest About working state must be inspected before further edits. Owner requests independent GrapeDeck sponsorship via Patreon and PayPal before release, with upstream recognition in dedicated credits. M3.3B localization remains pending authorization. No M4 authorization.
+
+## M3.3B current state
+M3.3B implemented locally and reported verified within scope. Canonical desktop localization catalog coverage is complete (2,229/2,229), not linguistic certification or proof of exhaustive runtime coverage. About page now prioritizes GrapeDeck, with Filee/YummyOrange credits and offline notices; inherited sponsorship button removed. Centralized DeckIdentity.PatreonUrl / PayPalUrl and ValidHttpsUrl reported implemented, hidden when unconfigured. Native linguistic review and inherited mixed-script filename display remain tracked. Final owner M3 acceptance pending. A static upstream capability inventory has been proposed before M4, not authorized.
