@@ -39,3 +39,6 @@ Advanced PDF editing, OCR, new engines, target-size algorithms, Vine, Natural Bu
 
 ## Approved Natural Bunch refinement (2026-12-16)
 All eight refinements approved by owner. The final overlay and configuration preview must use independent circular grapes in a natural 3–2–1 cluster: no donut ring, wedges or central hub. The inherited donut remains transitional until M4. See [BUNCH_SPECIFICATION.md](BUNCH_SPECIFICATION.md) for the controlling geometry, interaction, migration, customization and acceptance criteria.
+
+## About page and sponsorship
+Owner requested a product-first About page: GrapeDeck identity, tagline, display version, description and official project links first; dedicated Filee technical-foundation and YummyOrange inspiration credits second; preserve full applicable notices and offline licence access. Avoid implying upstream authors own or endorse GrapeDeck. Owner also requested official Patreon and PayPal sponsorship before final release. Prepare voluntary support UI, hide until valid owner-provided URLs are available, and add README badges and GitHub funding configuration before release. No embedded payments or intrusive prompts. Removal of inherited dedicated donation controls is proposed for owner approval; retain proper upstream acknowledgement.
