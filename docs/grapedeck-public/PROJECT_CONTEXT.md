@@ -47,3 +47,7 @@ Neon reports separate latest reference at `425f800169957356cf1e62a09c546984e4f20
 
 ## Approved Vine design — 2026-12-16
 The owner approved all twelve Adaptive Vine design decisions on 2026-12-16. [VINE_SPECIFICATION.md](VINE_SPECIFICATION.md) is the controlling approved design reference. Native feasibility remains unverified; no production implementation authorized.
+
+
+## Latest approved direction
+Adaptive Vine technical architecture approved after consolidated M4-D2 review. See VINE_SPECIFICATION.md. No native proof of concept or production implementation performed. Codex M3.4 remains outstanding; other agents idle pending consolidation.
