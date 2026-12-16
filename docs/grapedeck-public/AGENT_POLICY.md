@@ -27,3 +27,6 @@ Neon reports completed localization, About and hidden sponsorship integration; 1
 
 ## Current handoff — 2026-12-16
 M3.3C owner acceptance complete (8/8). Both agents idle. Next proposed assignment is bounded static M3.4 capability inventory comparing the supplied Filee README, pinned foundation and current local registry/source. Requires explicit owner authorization. No automatic upstream merge, feature implementation, repeated full testing, source publication or M4 work. Preserve outstanding release gates.
+
+## M3.4-N research handoff and model allocation
+Neon completed isolated upstream research; Codex retains M3.4 inventory ownership and should consume the handoff rather than repeat upstream research. Future agent assignments must specify platform, recommended model and reasoning setting (where selectable), context continuity and usage-aware rationale. Prefer economical capable models for routine/static work, escalate for genuine complexity, consider Claude alongside Gemini and Codex, preserve nonoverlapping ownership. No new implementation without owner approval.
