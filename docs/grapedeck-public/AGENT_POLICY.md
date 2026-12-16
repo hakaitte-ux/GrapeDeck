@@ -21,3 +21,6 @@ M3.3A verification performed; one remaining group-header selection exception cor
 
 ## Latest coordination update
 M3.3A closed after successful targeted verification. Codex subsequently made About page changes; an About test remains unresolved and its work was interrupted by usage limits. Proposed next assignment is Neon M3.3B, preserving the unfinished About changes and verifying them within scope; requires owner authorization. Codex must remain idle during Neon source edits. Do not assume new About changes have passed all checks. Preserve offline notices and official product identity. Sponsorship links must be owner-provided and verified before activation. No source synchronization or publication.
+
+## M3.3B handoff
+Neon reports completed localization, About and hidden sponsorship integration; 11/11 focused tests and native smoke passed. Both agents idle pending owner review. Preserve latest local working tree. Do not repeat M3 verification indiscriminately. Native linguistic review, inherited mixed-script display and release sponsorship configuration remain outstanding. Proposed M3.4 static feature-parity comparison requires separate authorization; no wholesale upstream merge, source synchronization or M4 work.
