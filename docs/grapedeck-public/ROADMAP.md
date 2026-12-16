@@ -46,3 +46,6 @@ Neon reports all seven localization batches complete: 2,229 canonical English an
 
 ## Final M3 acceptance — 2026-12-16
 Owner approved all eight M3.3C acceptance criteria without additional feedback: shell/identity, Frost/Charcoal, grouped 26-page navigation, About/credits, localization subject to linguistic review, sponsorship-ready integration, integrated verification/corrections, and carry-forward refinements. M3 is formally closed. M3.4 static feature parity and capability inventory is proposed, not authorized; M4 remains unauthorized. Release gates and documented limitations remain open.
+
+## M3.4-N upstream research completion
+Neon reports isolated comparison of pinned Filee `0823374c` with official upstream and synchronized owner fork `425f8001`: 316 commits, 460 changed files, 34 grouped material additions. No active application changes. Candidate security/data-integrity fixes and contextual interaction improvements require Codex confirmation against the current working tree before integration authorization. M3.4 main inventory remains outstanding. Preserve existing milestone ownership: compression M5, Markdown M6, image/media M7, advanced PDF M8, ecosystem M9, release M10. No upstream merge or M4 authorization.
