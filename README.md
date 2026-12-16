@@ -66,6 +66,7 @@ As of 16 December 2026, foundation research, design approval and technical prepa
 
 - [Project context](docs/grapedeck-public/PROJECT_CONTEXT.md)
 - [Approved design and decisions](docs/grapedeck-public/DESIGN_BASELINE.md)
+- [Natural Bunch interaction specification](docs/grapedeck-public/BUNCH_SPECIFICATION.md)
 - [Roadmap and progress](docs/grapedeck-public/ROADMAP.md)
 - [Agent coordination and handoff policy](docs/grapedeck-public/AGENT_POLICY.md)
 
