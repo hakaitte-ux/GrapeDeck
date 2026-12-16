@@ -17,7 +17,7 @@ The goal is a local-first toolkit with quick actions at the cursor, dedicated ed
 
 | Component | Purpose | Status |
 |---|---|---|
-| **The Deck** | Main workspace with searchable tools, grouped navigation and job history | Approved design; shell implementation next |
+| **The Deck** | Main workspace with searchable tools, grouped navigation and job history | Shell implemented locally; visual review pending |
 | **The Bunch** | Natural six-grape contextual menu with Convert, Tools and Actions modes; leaf cancels | Planned; inherited radial menu retained locally |
 | **The Vine** | Desktop shelf for staged inputs, collections and draggable results | Planned |
 | **Markdown Studio** | Source document, editable Markdown and rendered preview side by side | Planned; inherited Markdown routes available locally |
@@ -52,7 +52,7 @@ Frost (light) and Charcoal (dark) themes follow the system by default. Grape pur
 
 ## Dhivehi support
 
-Full English and Dhivehi support is a core product requirement. The local foundation supports language switching, RTL layout and authorized local Faruma font resolution. Translation coverage is currently partial; full coverage, linguistic review, mixed-script editing and document fidelity remain development requirements. Dhivehi OCR is subject to feasibility.
+Full English and Dhivehi support is a core product requirement. The local foundation supports language switching, RTL layout and authorized local Faruma font resolution. The new shell is reported localized in Dhivehi; inherited translation coverage is currently partial; full coverage, linguistic review, mixed-script editing and document fidelity remain development requirements. Dhivehi OCR is subject to feasibility.
 
 Faruma is not included in this repository or public distributions pending permission.
 
@@ -62,7 +62,7 @@ No public installation instructions are available yet. Windows is the initial ta
 
 ## Development status
 
-As of 16 December 2026, foundation research, design approval and technical preparation are complete. M3.1 delivered local identity, theme, navigation and localization infrastructure. M3.2 is the next shell milestone. Native Windows launch, mixed-script rendering and selected inherited operations were reported verified in M3.1; comprehensive regression and distribution clearance remain outstanding.
+As of 16 December 2026, foundation research, design approval and technical preparation are complete. M3.1 delivered local identity, theme, navigation and localization infrastructure. M3.2 has delivered the local grouped shell, global search, Home workspace and existing-tool entry points. Owner visual review and M3.3 integrated verification remain pending. Native Windows launch, mixed-script rendering and selected inherited operations were reported verified in M3.1; comprehensive regression and distribution clearance remain outstanding.
 
 - [Project context](docs/grapedeck-public/PROJECT_CONTEXT.md)
 - [Approved design and decisions](docs/grapedeck-public/DESIGN_BASELINE.md)
