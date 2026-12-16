@@ -11,7 +11,7 @@ Snapshot: 2026-12-16. Status based on supplied local agent reports; not an indep
 | M3.2 | Accepted / complete | Neon shell, grouped navigation and working tool discovery |
 | M3.3 | Accepted / closed | Integrated verification and bounded localization completion |
 | M3.4 | Complete (reported) | Static capability inventory and upstream applicability review |
-| M3.5 | Implemented; owner acceptance pending | Narrow safety and stability corrections |
+| M3.5 | Accepted / closed | Narrow safety and stability corrections |
 | M4 | Design approved; implementation pending | Natural Bunch and Vine |
 | M5 | Planned | Compression and utilities |
 | M6 | Planned | Markdown Studio |
@@ -70,3 +70,7 @@ Owner authorized bounded stabilization after M3.4. Scope: confirmed Watch Folder
 
 ## M3.5 technical completion — 2026-12-16
 Codex reports targeted stabilization and final engine-security closure complete. Initial Release build passed with 12 warnings and zero errors; 20 focused tests passed. Independent Neon package investigation resolved a download-payload discrepancy. Final closure Release build passed with 11 inherited warnings and zero errors (13.65 seconds); 18 focused tests passed with no failures or skips. Optional-engine version eligibility and checksum checks are reported enforced. Remaining limitations include installed-engine runtime and signature verification, historical package checksum provenance, source-version detection edge cases, memory estimation and native non-Windows verification. Technical completion is reported, not independently reproduced. Owner acceptance and separate M4.1 authorization remain pending. Native Vine experiments and redistribution clearance remain open.
+
+
+## Owner authorization — 2026-12-16
+M3.5 accepted and closed with documented verification limitations. M4.1 Natural Bunch infrastructure authorized exclusively for Codex: functional minimal overlay, shared geometry and hit testing, modes/pages/groups, non-destructive profile migration, registry-driven compatibility, targeted contextual prerequisites and a minimal shared gesture-ownership seam. M4.2 visual polish and configuration editor, M4.3 integrated native verification, and Vine implementation/experiments remain separately gated. Preserve existing source and release clearance boundaries. This supersedes earlier pending M4.1 authorization statements.
