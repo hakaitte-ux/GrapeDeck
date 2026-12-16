@@ -1,6 +1,6 @@
 # Natural Bunch — approved interaction specification
 
-Approved by project owner on 2026-12-16. Supersedes any donut-like final visual proposal. M4 implementation is not yet authorized.
+Approved by project owner on 2026-12-16. Supersedes any donut-like final visual proposal. M4.1 infrastructure is owner-authorized; M4.2 and later phases remain separately gated.
 
 ## Geometry and identity
 Independent circular action targets in an organic 3–2–1 cluster, with slight vertical offsets, visible gaps and no outer ring, wedges or central hub. Transparent native overlay. Noninteractive stem and sage-green cancellation leaf. Frost and Charcoal variants. Default diameter 74 DIP, horizontal spacing approximately 10 DIP, nearest vertical gaps approximately 4–10 DIP, cluster width approximately 242 DIP, leaf approximately 80 × 46 DIP. Dimensions are starting points subject to native DPI, readability and hit-testing validation. Hover changes appearance, not hit area. Ordinary UI radius remains 8 DIP.
@@ -23,3 +23,7 @@ Faruma for Thaana through authorized local resolution; correct RTL labels and fl
 ## Implementation and acceptance
 M4.1 Codex: geometry/hit testing, modes, non-destructive migration and safe cancellation; M4.2 Neon: rendering, animation, themes and profile editor; M4.3 focused native Windows and visual verification. Vine receives separate bounded scope. M3.3 integrated verification/localization precedes M4. No source changes authorized by this document.
 Acceptance: actual native overlay and editor preview visibly resemble grape bunches, no donut ring/wedges/hub; all inherited actions preserved and reachable; correct cancellation and drop routing; no duplicate jobs; verified keyboard, mixed DPI, screen edges, modes, pagination, grouped actions, both themes and Dhivehi labels. Capture real runtime evidence. Do not claim unverified behavior as complete.
+
+
+## Owner authorization — 2026-12-16
+M3.5 accepted and closed with documented verification limitations. M4.1 Natural Bunch infrastructure authorized exclusively for Codex: functional minimal overlay, shared geometry and hit testing, modes/pages/groups, non-destructive profile migration, registry-driven compatibility, targeted contextual prerequisites and a minimal shared gesture-ownership seam. M4.2 visual polish and configuration editor, M4.3 integrated native verification, and Vine implementation/experiments remain separately gated. Preserve existing source and release clearance boundaries. This supersedes earlier pending M4.1 authorization statements.
