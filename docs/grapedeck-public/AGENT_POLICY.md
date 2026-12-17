@@ -34,3 +34,7 @@ Neon completed isolated upstream research; Codex retains M3.4 inventory ownershi
 
 ## Latest approved direction
 Usage-conscious execution refinement: prefer short targeted prompts, reuse saved handoffs, produce useful artifacts early and checkpoint each bounded work stage. Avoid redundant context gathering and multiple reports unless justified. Expensive reasoning reserved for specific difficult questions. M3.4 resume retains full inventory scope but consolidates deliverables into a report and two CSV inventories; preserve existing partial artifacts and never restart completed work. No further agent assignments until Codex available.
+
+
+## Release target and parallel workstreams — 2026-12-17
+Owner requires a publicly downloadable, installable, fully functional Windows product by December 31, 2026, not a demonstration alone. This is a target, not a guaranteed delivery date. Security, original-file integrity, licensing, and distribution clearance remain mandatory release gates; no silent removal of approved scope. GPT-6.3 Astra Medium is the owner's preferred primary Codex configuration. M4.3A retains exclusive production source ownership; independent studio integration/design preparation and distribution-clearance research may proceed concurrently without modifying production source. Release research begins now rather than waiting for M10. Existing source/history/binary publication holds remain effective until clearance. Agent usage constraints and native verification gaps must be reported honestly.
